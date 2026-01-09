@@ -1,0 +1,99 @@
+h2 {
+  text-align: center;
+  color: red;
+  font-weight: 600;
+}
+
+header {
+  border: 3px solid black;
+  border-radius: 15px;
+  text-align: center;
+  background-color: rgb(235, 82, 47);
+}
+
+html {
+  background-color: #8dc6c6;
+}
+
+p {
+  color: rgb(165, 42, 42);
+}
+h2 {
+  margin-left: 50px;
+  padding: 5px;
+}
+section {
+  padding: 15px;
+  margin: 15px;
+  border: 3px solid black;
+  border-radius: 15px;
+  animation: fadeout 3s ease-in;
+}
+button:hover {
+  background-color: darkgreen;
+}
+nav a :hover {
+  text-decoration: underline;
+  color: purple;
+}
+input[type="radio"] {
+  color: yellowgreen;
+}
+@keyframes fadeout {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0px);
+  }
+}
+main {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+table {
+  width: 100%;
+  margin-top: 10px;
+}
+th,
+td {
+  border: 1px solid black;
+  padding: 20px;
+  text-align: left;
+}
+th {
+  background-color: blue;
+}
+tfoot {
+  background-color: rgb(200, 81, 81);
+}
+form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+input,
+select,
+textarea,
+button {
+  padding: 10px;
+  border-radius: 10px;
+}
+button {
+  cursor: pointer;
+  width: -100%;
+}
+button:hover {
+  transition: transform 0.33 easein;
+}
+button:hover {
+  transform: scale(1.05);
+}

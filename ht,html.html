@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="description" content="HTML tags example" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HTML Tags Demo</title>
+    <link rel="stylesheet" href="C:\Users\KARTHIK\Desktop\full stack\ht.css" />
+    <!-- <style>
+      body {
+        font-family: Arial, sans-serif;
+      }
+    </style> -->
+  </head>
+
+  <body>
+    <header>
+      <h1>HTML Tags Demonstration</h1>
+      <nav>
+        <a href="#text">Text</a> | <a href="#form">Form</a> |
+        <a href="#table">Table</a> |
+        <a href="#media">Media</a>
+      </nav>
+    </header>
+
+    <hr />
+
+    <main>
+      <section id="text">
+        <h2>Text & Formatting</h2>
+        <p>
+          This is a <strong>paragraph</strong> with <em>emphasis</em> and
+          <mark>highlighted</mark> text.
+        </p>
+        <p>Water formula: H<sub>2</sub>O, Square: x<sup>2</sup></p>
+        <blockquote>This is a blockquote example.</blockquote>
+        <p>Inline quote: <q>HTML is easy</q></p>
+        <p>
+          <abbr title="HyperText Markup Language">HTML</abbr> is used for web
+          pages.
+        </p>
+        <p>Keyboard shortcut: <kbd>ctrl</kbd> + <kbd>S</kbd></p>
+        <p>Code example: <code>console.log("Hello")</code></p>
+        <pre>
+function hello() {
+  console.log("Hello World");
+}
+  </pre
+        >
+        <p>function hello() { console.log("Hello World"); }</p>
+      </section>
+
+      <hr />
+
+      <section>
+        <h2>Lists</h2>
+        <ul>
+          <li>HTML</li>
+          <li>CSS</li>
+          <li>JavaScript</li>
+        </ul>
+
+        <ol>
+          <li>Login</li>
+          <li>Dashboard</li>
+          <li>Logout</li>
+        </ol>
+
+        <dl>
+          <dt>HTML</dt>
+          <dd>Markup language</dd>
+          <dt>CSS</dt>
+          <dd>Styling language</dd>
+        </dl>
+      </section>
+
+      <hr />
+
+      <section id="table">
+        <h2>Table</h2>
+        <table border="3">
+          <caption>
+            Student Marks
+          </caption>
+          <thead>
+            <tr>
+              <th>Name</th>
+              <th>Marks</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Rakesh</td>
+              <td>90</td>
+            </tr>
+            <tr>
+              <td>Anita</td>
+              <td>85</td>
+            </tr>
+          </tbody>
+          <tfoot>
+            <tr>
+              <td>Total</td>
+              <td>175</td>
+            </tr>
+          </tfoot>
+        </table>
+      </section>
+
+      <hr />
+
+      <section id="form">
+        <h2>Form</h2>
+        <form>
+          <label>Name:</label>
+          <input type="text" /><br />
+
+          <label>Email:</label>
+          <input type="email" /><br />
+
+          <label>Password:</label>
+          <input type="password" /><br />
+
+          <label>Gender:</label>
+          <input type="radio" name="gender" /> Male
+          <input type="radio" name="gender" /> Female<br />
+
+          <label>Skills:</label>
+          <input type="checkbox" /> HTML <input type="checkbox" /> CSS<br />
+
+          <label>Country:</label>
+          <select>
+            <option>India</option>
+            <option>USA</option></select
+          ><br />
+
+          <label>Message:</label><br />
+          <textarea placeholder="Enter message"></textarea><br />
+
+          <button type="submit">Submit</button>
+        </form>
+      </section>
+
+      <hr />
+
+      <section id="media">
+        <h2>Media</h2>
+
+        <figure>
+          <img
+            src="C:\Users\KARTHIK\Downloads\porsche-911-turbo-s-black-background-amoled-pitch-black-3840x2160-7730.jpg"
+            width="700"
+            alt="Sample Image"
+          />
+          <figcaption>Sample Image Caption</figcaption>
+        </figure>
+
+        <audio controls>
+          <source
+            src="C:\Users\KARTHIK\Music\I Wanna Be Yours - Franklaay, Melodyz Town.m4a"
+            type="audio/mp4"
+          />
+        </audio>
+
+        <video controls width="700">
+          <source
+            src="C:\Users\KARTHIK\Downloads\Salaar-Part-1-Telugu-drh8i-2023.mp4"
+            type="video/mp4"
+          />
+        </video>
+
+        <iframe src="https://example.com" width="300" height="200"></iframe>
+      </section>
+
+      <hr />
+
+      <section>
+        <h2>Interactive Elements</h2>
+        <details>
+          <summary>Click to expand</summary>
+          Hidden content inside details tag.
+        </details>
+
+        <progress value="70" max="100"></progress>
+        <meter value="0.6">60%</meter>
+      </section>
+    </main>
+
+    <aside>
+      <p>This is an aside (sidebar content).</p>
+    </aside>
+
+    <footer>
+      <address>
+        Contact: <a href="mailto:test@example.com">test@example.com</a>
+      </address>
+      <p>© 2025 HTML Demo</p>
+    </footer>
+
+    <script>
+      console.log("HTML Tags Demo Loaded");
+    </script>
+  </body>
+</html>
